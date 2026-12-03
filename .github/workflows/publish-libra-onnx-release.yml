@@ -1,0 +1,68 @@
+name: Publish Libra-TTS ONNX release
+
+# Run once by hand: Actions tab -> "Publish Libra-TTS ONNX release" -> Run workflow.
+# It puts the four large Libra-TTS runtime files on a GitHub Release. Release
+# downloads don't count against the monthly Git LFS bandwidth quota, so the
+# video prompt can download the model on every run for free.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  TAG: libra-tts-onnx-v1
+  # Hugging Face Ekam/Libra-TTS commit that this repo is a copy of.
+  HF_REV: a29b9e64155bffd08966f180502ca412cb358c92
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+
+      - name: Write checksums
+        run: |
+          cat > SHA256SUMS.txt <<'EOF'
+          21cbba93fc2b3723c68db44ba5a8ff1a22a3f7bed34a5adbd5a165e17fff551c  tokenizer.json
+          84dc39a3a7366002b721cc635d0f266dfde9846196f8f95796827b3ca604903e  decoder.onnx
+          a4eecb0ec7842075f8d91e2ae32e62b399f220c334a8e3c63491e2d1a3792fc2  predictor.onnx
+          5cf29ea9c9ba21937e01f56be683bb6f6cc0e91cb309dd77b44f3925b9ab5eba  talker.onnx
+          EOF
+
+      # Hugging Face first, so this one-time job doesn't use the repo's LFS
+      # bandwidth either. The checksums guarantee the bytes are identical to
+      # the Git LFS copies; if anything differs, the LFS copy is used instead.
+      - name: Download the files
+        run: |
+          mkdir -p release
+          for f in tokenizer.json onnx/decoder.onnx onnx/predictor.onnx onnx/talker.onnx; do
+            curl -fL --retry 3 -o "release/$(basename "$f")" \
+              "https://huggingface.co/Ekam/Libra-TTS/resolve/${HF_REV}/${f}" \
+              || rm -f "release/$(basename "$f")"
+          done
+          if ! (cd release && sha256sum -c ../SHA256SUMS.txt); then
+            echo "Hugging Face copy missing or different; using this repo's Git LFS copy."
+            git lfs install --local
+            git lfs pull --include="tokenizer.json,onnx/*"
+            cp tokenizer.json onnx/decoder.onnx onnx/predictor.onnx onnx/talker.onnx release/
+            (cd release && sha256sum -c ../SHA256SUMS.txt)
+          fi
+          cp SHA256SUMS.txt release/
+          ls -l release
+
+      - name: Create or update the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$TAG" release/* --repo "$GITHUB_REPOSITORY" --clobber
+          else
+            gh release create "$TAG" release/* --repo "$GITHUB_REPOSITORY" \
+              --target "$GITHUB_SHA" \
+              --title "Libra-TTS ONNX weights v1" \
+              --notes "Exact copies of tokenizer.json and onnx/{talker,predictor,decoder}.onnx from Hugging Face Ekam/Libra-TTS commit a29b9e6, the same files this repo keeps in Git LFS. Download them from here instead of Git LFS: release downloads don't use the monthly LFS bandwidth. Check them with SHA256SUMS.txt. config.json and frontend/ are regular files in the repo."
+          fi
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets[] | "\(.name) \(.size)"'
