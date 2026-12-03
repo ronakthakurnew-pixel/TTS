@@ -1,0 +1,373 @@
+# Abbreviations hinted as letter names when written in capitals: one hint per letter, or one for the whole
+# abbreviation where marked joined. Capitals not listed here are read as written.
+AAD
+AADT
+ABB
+ABE
+ABO
+ACI
+ACOG
+ADAS
+AGE
+AGO
+AK
+AKA
+ALU
+AN
+ANN
+ANP
+AONB
+APAC
+APO
+ARA
+ARC
+ARI	joined
+ART
+ASI	joined
+ASSR
+ATX
+AUD
+AUG	joined
+AUS
+AVA
+AWI
+AX
+BA
+BAC
+BAE
+BAP
+BDO
+BEA
+BEF
+BIS
+BOD
+BRI
+CA
+CAA
+CAB
+CAC
+CAE
+CAS
+CEF
+CEM
+CER
+CHA	joined
+CHR
+CID
+CIF
+CIL
+CIN
+CIP	joined
+CIR
+CLA	joined
+COD
+COL
+COP
+COPD
+COS
+COX
+CRC
+CRE
+CRI
+CRU
+CUGA
+CUP
+CZ
+DAF
+DAT
+DCF
+DEC
+DEM
+DEP
+DG
+DIA	joined
+DIC
+DOC
+DOF
+DOP
+DOT
+DRA
+DRE
+DRI
+DUP
+ECT
+ED
+EDTA
+EFF	joined
+EJ
+EK
+EL
+ELA
+ELL
+ELO
+ELT
+EMEA	joined
+EN
+ENG
+EPFL
+EPIC
+EPRI
+EPS
+ERT
+ESS	joined
+EZ
+FAC
+FACS
+FAI
+FAP
+FASD
+FAW
+FIM
+FIU	joined
+FO
+FOB	joined
+FRA
+FTIR
+GA
+GAAP
+GAC
+GAO
+GC
+GEF
+GK
+GO
+GOC
+GRI
+GRU
+HER
+HQ
+HV	joined
+IAAF
+IAM
+IANS
+IAST
+IB
+ICTY
+IDA
+IFK
+IFPRI	joined
+IFR
+IIHF
+IJA
+IK
+IL
+ILP
+IM
+IMG
+INC
+IND
+INN
+INRA
+INS
+IOS
+IPP
+IRI	joined
+IRR
+ISD	joined
+ISI	joined
+ISSN
+ISTE
+ISU	joined
+ITE
+ITI
+ITIS
+ITP
+IU
+JA
+JDK
+JE
+JG
+JHU
+JM
+JO	joined
+JY
+KB
+KE
+KH
+KI
+KJV
+KK
+KR
+LAC
+LAX
+LB
+LDAP
+LEA	joined
+LEP
+LJ
+LNER
+LO
+LOC
+LOL	joined
+LU	joined
+LW
+MAA
+MAPK	joined
+MAS	joined
+MED
+MES	joined
+MIA
+MIC	joined
+MIS
+MISL
+MOC
+MOE
+MOF
+MOV
+MPG
+MR
+MSR
+MUP
+MVC	joined
+MYP	joined
+MZ
+NAFLD	joined
+NBER
+NEP
+NER
+NHGRI
+NHTSA	joined
+NIDDK
+NINDS
+NIS	joined
+NIT
+NIV
+NOC
+NOK
+NOS	joined
+NREL
+NUI
+NYS	joined
+OFC
+OFI
+OFK
+OFM	joined
+OIE
+OIF	joined
+OLS
+ONS
+OOP
+ORC
+ORP
+OSA	joined
+OU
+OUP
+OW
+PAC
+PAF
+PAS
+PEC
+PEM
+PFOS	joined
+PI
+PIAA
+PIC
+PII
+PIL
+PLO
+PMID
+POC
+POW
+PPD
+PQ
+PRA
+PRI
+PSHE	joined
+PSIP	joined
+PTEN
+PTH
+PTR
+PWI
+PYP
+RAC
+RES	joined
+RHI
+RIC
+RIF
+ROC
+ROK
+ROP
+ROS
+ROV	joined
+RUC
+RW
+SAA	joined
+SAE
+SATB
+SCID
+SCO
+SDRAM
+SEL
+SEN
+SER	joined
+SIA
+SIC
+SIP
+SIV
+SKA
+SNCC
+SOA
+SOC
+SOE
+SOI
+SOV
+SPE
+SRI
+SSSI	joined
+STR
+SUD
+SWC
+SY
+TA
+TAC
+TEC
+TEM
+TI
+TIA
+TIG
+TMP
+TOC
+TOR
+TRC
+TRL
+TTY
+TW
+TXT
+UAW
+UIL
+UNFPA	joined
+UNT
+UP
+UPA
+UR
+USAC	joined
+USS
+VAC
+VAD
+VAT
+VD
+VEGF
+VG
+VIC
+VIS
+VOD
+VOR
+VRE
+VU
+WCS
+WEF
+WEP
+WI
+WIAA
+WIP
+WO
+WRI
+WWC
+WY
+XO
+XS
+XXL
+XXXX	joined
+XYZ
+YA
+ZZ

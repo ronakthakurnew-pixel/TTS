@@ -1,0 +1,261 @@
+# US English pronunciations of names, brands, places and loanwords, as ARPAbet (CMUdict symbols).
+# word(s) <TAB> ARPAbet, words separated by ' | ' <TAB> case: i = any case and accents, exact = as written <TAB> category
+Intel	IH1 N T EH2 L	i	brand:tech
+Nvidia	EH0 N V IH1 D IY0 AH0	i	brand:tech
+Qualcomm	K W AA1 L K AA2 M	i	brand:tech
+Xiaomi	SH AW1 M IY0	i	brand:tech
+Asus	EY1 S UW2 S	i	brand:tech
+Panasonic	P AE2 N AH0 S AA1 N IH0 K	i	brand:tech
+Nikon	N AY1 K AA2 N	i	brand:tech
+PayPal	P EY1 P AE2 L	i	brand:tech
+Airbnb	EH1 R B IY2 EH2 N B IY1	i	brand:tech
+Alibaba	AE1 L IH0 B AA2 B AH0	i	brand:tech
+Tencent	T EH1 N S EH2 N T	i	brand:tech
+Xerox	Z IH1 R AA2 K S	i	brand:tech
+Realme	R IY1 L M IY2	i	brand:tech
+Logitech	L AA1 JH IH0 T EH2 K	i	brand:tech
+Miele	M IY1 L AH0	i	brand:tech
+Hisense	HH AY1 S EH2 N S	i	brand:tech
+Shein	SH IY1 IH0 N	i	brand:tech
+Temu	T EH1 M UW0	i	brand:tech
+Volkswagen	V OW1 K S W AA2 G AH0 N	i	brand:cars
+Audi	AW1 D IY0	i	brand:cars
+Porsche	P AO1 R SH AH0	i	brand:cars
+Renault	R AH0 N OW1	i	brand:cars
+Citroën	S IH1 T R OW0 EH2 N	i	brand:cars
+Hyundai	HH AH1 N D EY2	i	brand:cars
+Nissan	N IY1 S AA2 N	i	brand:cars
+Subaru	S UW1 B ER0 UW2	i	brand:cars
+Pagani	P AH0 G AA1 N IY0	i	brand:cars
+Mitsubishi	M IH2 T S UW0 B IY1 SH IY0	i	brand:cars
+SEAT	S EY1 AE2 T	exact	brand:cars
+Louis Vuitton	L UW1 IY0 | V W IY0 T AA1 N	i	brand:fashion & luxury
+Hermès	EH0 R M EH1 Z	i	brand:fashion & luxury
+Chanel	SH AH0 N EH1 L	i	brand:fashion & luxury
+Gucci	G UW1 CH IY0	i	brand:fashion & luxury
+Versace	V ER0 S AA1 CH IY0	i	brand:fashion & luxury
+Givenchy	ZH IY2 V AA0 N SH IY1	i	brand:fashion & luxury
+Balenciaga	B AH0 L EH2 N S IY0 AA1 G AH0	i	brand:fashion & luxury
+Yves Saint Laurent	IY1 V | S AE1 N | L AO0 R AA1 N	i	brand:fashion & luxury
+Hublot	UW0 B L OW1	i	brand:fashion & luxury
+Bulgari	B UH1 L G AA0 R IY0	i	brand:fashion & luxury
+Moschino	M AO0 S K IY1 N OW0	i	brand:fashion & luxury
+Ermenegildo Zegna	EH2 R M AH0 N AH0 JH IH1 L D OW0 | Z EH1 N Y AH0	i	brand:fashion & luxury
+Loewe	L OW0 EH1 V EY0	i	brand:fashion & luxury
+Lanvin	L AA0 N V AE1 N	i	brand:fashion & luxury
+Bottega Veneta	B OW0 T EY1 G AH0 | V AH0 N EH1 T AH0	i	brand:fashion & luxury
+Audemars Piguet	OW1 D AH0 M AA2 R | P IY0 G EY1	i	brand:fashion & luxury
+Moncler	M AA0 N K L EH1 R	i	brand:fashion & luxury
+Moët	M OW0 EH1 T	i	brand:food & drink
+Häagen-Dazs	HH AA1 G AH0 N | D AA2 Z	i	brand:food & drink
+Haribo	HH AE1 R IH0 B OW0	i	brand:food & drink
+Perrier	P EH2 R IY0 EY1	i	brand:food & drink
+Evian	EH1 V IY0 AA2 N	i	brand:food & drink
+Danone	D AE0 N OW1 N	i	brand:food & drink
+Domino's	D AA1 M AH0 N OW2 Z	i	brand:food & drink
+Chipotle	CH IH0 P OW1 T L EY0	i	brand:food & drink
+L'Oréal	L AO2 R IY0 AE1 L	i	brand:consumer & other
+Lancôme	L AA1 N K OW2 M	i	brand:consumer & other
+Garnier	G AA0 R N Y EY1	i	brand:consumer & other
+Gillette	JH IH0 L EH1 T	i	brand:consumer & other
+Duracell	D UH1 R AH0 S EH2 L	i	brand:consumer & other
+Lufthansa	L AH1 F T HH AA2 N Z AH0	i	brand:consumer & other
+Lidl	L IY1 D AH0 L	i	brand:consumer & other
+Carrefour	K AA1 R F UH2 R	i	brand:consumer & other
+Ikea	AY0 K IY1 AH0	i	brand:consumer & other
+Givaudan	ZH IY1 V OW0 D AA2 N	i	brand:consumer & other
+Braun	B R AO1 N	exact	brand:consumer & other
+Nietzsche	N IY1 CH AH0	i	philosophy
+Descartes	D EY0 K AA1 R T	i	philosophy
+Leibniz	L AY1 B N IH0 T S	i	philosophy
+Husserl	HH UH1 S ER0 L	i	philosophy
+Foucault	F UW0 K OW1	i	philosophy
+Derrida	D EH1 R IH0 D AH0	i	philosophy
+Sartre	S AA1 R T R AH0	i	philosophy
+Camus	K AE0 M UW1	i	philosophy
+Simone de Beauvoir	S IH0 M OW1 N | D AH0 | B OW0 V W AA1 R	i	philosophy
+Habermas	HH AA1 B ER0 M AA2 S	i	philosophy
+Levinas	L EH1 V IH0 N AA2 S	i	philosophy
+Žižek	ZH IY1 ZH EH0 K	i	philosophy
+Laozi	L AW2 T S AH1	i	philosophy
+Zhuangzi	JH W AA1 NG D Z AH0	i	philosophy
+Averroes	AH0 V EH1 R OW0 IY2 Z	i	philosophy
+Maimonides	M AY0 M AA1 N IH0 D IY2 Z	i	philosophy
+Aquinas	AH0 K W AY1 N AH0 S	i	philosophy
+Boethius	B OW0 IY1 TH IY0 AH0 S	i	philosophy
+Plotinus	P L OW0 T AY1 N AH0 S	i	philosophy
+Epictetus	EH2 P IH0 K T IY1 T AH0 S	i	philosophy
+Heraclitus	HH EH2 R AH0 K L AY1 T AH0 S	i	philosophy
+Anaximander	AE0 N AE2 K S IH0 M AE1 N D ER0	i	philosophy
+Diogenes	D AY0 AA1 JH AH0 N IY2 Z	i	philosophy
+Thucydides	TH UW0 S IH1 D IH0 D IY2 Z	i	philosophy
+Ibn Khaldun	IH1 B AH0 N | HH AE0 L D UW1 N	i	philosophy
+Machiavelli	M AE2 K IY0 AH0 V EH1 L IY0	i	philosophy
+Gramsci	G R AA1 M SH IY0	i	philosophy
+Hatshepsut	HH AE0 T SH EH1 P S UH0 T	i	history
+Ramesses	R AE1 M AH0 S IY2 Z	i	history
+Tutankhamun	T UW2 T AH0 NG K AA1 M UW0 N	i	history
+Nebuchadnezzar	N EH2 B Y AH0 K AH0 D N EH1 Z ER0	i	history
+Gilgamesh	G IH1 L G AH0 M EH2 SH	i	history
+Xerxes	Z ER1 K S IY0 Z	i	history
+Themistocles	TH AH0 M IH1 S T AH0 K L IY2 Z	i	history
+Pericles	P EH1 R IH0 K L IY2 Z	i	history
+Alcibiades	AE2 L S IH0 B AY1 AH0 D IY2 Z	i	history
+Leonidas	L IY0 AH0 N AY1 D AH0 S	i	history
+Boudica	B UW1 D IH0 K AH0	i	history
+Caligula	K AH0 L IH1 G Y AH0 L AH0	i	history
+Diocletian	D AY2 AH0 K L IY1 SH AH0 N	i	history
+Attila	AH0 T IH1 L AH0	i	history
+Genghis Khan	JH EH1 NG G IH0 S | K AA1 N	i	history
+Suleiman	S UW1 L EY0 M AA2 N	i	history
+Mehmed	M EH1 M EH0 D	i	history
+Chandragupta	CH AH2 N D R AH0 G UH1 P T AH0	i	history
+Zheng He	JH AH1 NG | HH AH1	i	history
+Sundiata	S UW2 N JH AA1 T AH0	i	history
+Toussaint Louverture	T UW0 S AE1 N | L UW2 V ER0 T UH1 R	i	history
+Metternich	M EH1 T ER0 N IH0 K	i	history
+Garibaldi	G AE2 R IH0 B AO1 L D IY0	i	history
+Lafayette	L AA2 F IY0 EH1 T	i	history
+Sacagawea	S AE2 K AH0 JH AH0 W IY1 AH0	i	history
+Tecumseh	T AH0 K AH1 M S AH0	i	history
+Atahualpa	AA2 T AH0 W AA1 L P AH0	i	history
+Rasputin	R AE0 S P Y UW1 T IH0 N	i	history
+Goethe	G ER1 T AH0	i	arts
+Proust	P R UW1 S T	i	arts
+Rimbaud	R AE0 M B OW1	i	arts
+Baudelaire	B OW2 D AH0 L EH1 R	i	arts
+Dostoevsky	D AA2 S T AH0 Y EH1 F S K IY0	i	arts
+Turgenev	T UH0 R G EY1 N Y AH0 F	i	arts
+Nabokov	N AH0 B AO1 K AH0 F	i	arts
+Rilke	R IH1 L K AH0	i	arts
+Hölderlin	HH ER1 L D ER0 L IY2 N	i	arts
+Cervantes	S ER0 V AE1 N T IY0 Z	i	arts
+Borges	B AO1 R HH EH0 S	i	arts
+García Márquez	G AA0 R S IY1 AH0 | M AA1 R K EH0 S	i	arts
+Ionesco	Y AH0 N EH1 S K OW0	i	arts
+Dvořák	D V AO1 R ZH AA0 K	i	arts
+Shostakovich	SH AA2 S T AH0 K OW1 V IH0 CH	i	arts
+Rachmaninoff	R AA0 K M AA1 N IH0 N AO2 F	i	arts
+Prokofiev	P R OW0 K OW1 F IY0 EH0 F	i	arts
+Saint-Saëns	S AE2 N | S AA1 N S	i	arts
+Debussy	D EY2 B Y UW0 S IY1	i	arts
+Ravel	R AH0 V EH1 L	i	arts
+Monteverdi	M AA2 N T AH0 V EH1 R D IY0	i	arts
+Chopin	SH OW1 P AE2 N	i	arts
+Michelangelo	M AY2 K AH0 L AE1 N JH AH0 L OW2	i	arts
+Degas	D EY0 G AA1	i	arts
+Seurat	S UH0 R AA1	i	arts
+Gauguin	G OW0 G AE1 N	i	arts
+Schiele	SH IY1 L AH0	i	arts
+Magritte	M AH0 G R IY1 T	i	arts
+Hieronymus Bosch	HH AY0 R AA1 N IH0 M AH0 S | B AA1 SH	i	arts
+Euler	OY1 L ER0	i	science
+Riemann	R IY1 M AA2 N	i	science
+Poincaré	P W AE2 N K AA0 R EY1	i	science
+Fourier	F UH1 R IY0 EY2	i	science
+Cauchy	K OW0 SH IY1	i	science
+Heisenberg	HH AY1 Z AH0 N B ER0 G	i	science
+Dirac	D IH0 R AE1 K	i	science
+Ramanujan	R AA0 M AA1 N UH0 JH AH0 N	i	science
+Chandrasekhar	CH AH2 N D R AH0 SH EY1 K ER0	i	science
+Pasteur	P AE0 S T ER1	i	science
+Huygens	HH AY1 G AH0 N Z	i	science
+Leeuwenhoek	L EY1 V AH0 N HH UH2 K	i	science
+Noether	N ER1 T ER0	i	science
+Gödel	G ER1 D AH0 L	i	science
+Erdős	EH1 R D ER0 SH	i	science
+Archimedes	AA2 R K AH0 M IY1 D IY0 Z	i	science
+Edinburgh	EH1 D IH0 N B ER0 AH0	i	places
+Keighley	K IY1 TH L IY0	i	places
+Beaulieu	B Y UW1 L IY0	i	places
+Boise	B OY1 S IY0	i	places
+Albuquerque	AE1 L B AH0 K ER2 K IY0	i	places
+Willamette	W IH0 L AE1 M IH0 T	i	places
+Poughkeepsie	P AH0 K IH1 P S IY0	i	places
+Schenectady	S K AH0 N EH1 K T AH0 D IY0	i	places
+Puyallup	P Y UW0 AE1 L AH0 P	i	places
+Natchitoches	N AE1 K AH0 T IH0 SH	i	places
+Coeur d'Alene	K AO2 R | D AH0 L EY1 N	i	places
+Mackinac	M AE1 K AH0 N AO2	i	places
+La Jolla	L AH0 | HH OY1 AH0	i	places
+Reykjavik	R EY1 K Y AH0 V IH2 K	i	places
+Shenzhen	SH EH1 N JH EH1 N	i	places
+Phuket	P UW0 K EH1 T	i	places
+Oaxaca	W AH0 HH AA1 K AH0	i	places
+Guadalajara	G W AA2 D AH0 L AH0 HH AA1 R AH0	i	places
+Tbilisi	T AH0 B IH0 L IY1 S IY0	i	places
+Yerevan	Y EH2 R AH0 V AA1 N	i	places
+Antananarivo	AE2 N T AH0 N AE2 N AH0 R IY1 V OW0	i	places
+Cádiz	K AH0 D IH1 Z	i	places
+Gdańsk	G AH0 D AE1 N S K	i	places
+Wrocław	V R AO1 T S W AA0 F	i	places
+Szczecin	SH CH EH1 CH IY0 N	i	places
+Mykolaiv	M IH2 K OW0 L AY1 IY0 F	i	places
+Kubernetes	K UW2 B ER0 N EH1 T IY0 Z	i	tech
+Nginx	EH1 N JH IH0 N EH2 K S	i	tech
+Debian	D EH1 B IY0 AH0 N	i	tech
+LaTeX	L EY1 T EH2 K	exact	tech
+Canva	K AE1 N V AH0	i	tech
+Midjourney	M IH1 D JH ER2 N IY0	i	tech
+Databricks	D EY1 T AH0 B R IH2 K S	i	tech
+Supabase	S UW1 P AH0 B EY2 S	i	tech
+Vercel	V ER0 S EH1 L	i	tech
+Jupyter	JH UW1 P IH0 T ER0	i	tech
+NumPy	N AH1 M P AY2	i	tech
+Redis	R EH1 D IH0 S	i	tech
+Matplotlib	M AE1 T P L AA2 T L IH2 B	i	tech
+epitome	IH0 P IH1 T AH0 M IY0	i	words
+hyperbole	HH AY0 P ER1 B AH0 L IY0	i	words
+segue	S EH1 G W EY0	i	words
+quinoa	K IY1 N W AA2	i	words
+gnocchi	N Y OW1 K IY0	i	words
+bruschetta	B R UW0 S K EH1 T AH0	i	words
+açaí	AA2 S AA0 IY1	i	words
+pho	F AH1	i	words
+charcuterie	SH AA0 R K UW1 T ER0 IY2	i	words
+hors d'oeuvres	AO0 R | D ER1 V Z	i	words
+croissant	K R AH0 S AA1 N T	i	words
+jalapeño	HH AA2 L AH0 P EY1 N Y OW0	i	words
+colonel	K ER1 N AH0 L	i	words
+quay	K IY1	i	words
+victuals	V IH1 T AH0 L Z	i	words
+boatswain	B OW1 S AH0 N	i	words
+mischievous	M IH1 S CH AH0 V AH0 S	i	words
+schadenfreude	SH AA1 D AH0 N F R OY2 D AH0	i	words
+faux pas	F OW1 | P AA1	i	words
+ennui	AA0 N W IY1	i	words
+sommelier	S AH2 M AH0 L Y EY1	i	words
+synecdoche	S IH0 N EH1 K D AH0 K IY0	i	words
+anemone	AH0 N EH1 M AH0 N IY0	i	words
+hegemony	HH IH0 JH EH1 M AH0 N IY0	i	words
+chimera	K AY0 M IH1 R AH0	i	words
+awry	ER0 AY1	i	words
+naïve	N AY0 IY1 V	i	words
+Henri	AA0 N R IY1	i	freq-name
+Jose	HH OW0 Z EY1	i	freq-name
+Cornell	K AO0 R N EH1 L	i	freq-name
+Iranian	IH0 R EY1 N IY0 AH0 N	i	freq-name
+SA	EH2 S EY1	exact	acronym
+WWII	W ER1 L D | W AO1 R | T UW1	exact	acronym
+WWI	W ER1 L D | W AO1 R | W AH1 N	exact	acronym
+NIH	EH2 N AY2 EY1 CH	exact	acronym
+IEEE	AY1 | T R IH1 P AH0 L | IY1	exact	acronym
+GNU	G AH0 N UW1	exact	acronym
+ESA	IY2 EH2 S EY1	exact	acronym
+Québec	K W IH0 B EH1 K	i	freq-accented
+École	EY0 K OW1 L	i	freq-accented
+León	L EY0 OW1 N	i	freq-accented
+Université	Y UW2 N IY0 V EH2 R S IY0 T EY1	i	freq-accented
+Encyclopædia	EH0 N S AY2 K L AH0 P IY1 D IY0 AH0	i	freq-accented
+México	M EH1 HH IH0 K OW2	i	freq-accented
+Andrés	AA0 N D R EY1 S	i	freq-accented
+Frédéric	F R EY2 D EY0 R IY1 K	i	freq-accented
+Île	IY1 L	i	freq-accented
+Félix	F EY1 L IY0 K S	i	freq-accented
+Académie	AA2 K AA0 D EY0 M IY1	i	freq-accented
+Ó	OW1	exact	freq-accented
+Córdoba	K AO1 R D AH0 B AH0	i	freq-accented
+Jiménez	HH IH0 M EY1 N EH0 S	i	freq-accented
+Éireann	EH1 R AH0 N	i	freq-accented
+Tomás	T OW0 M AA1 S	i	freq-accented
+Günther	G UH1 N T ER0	i	freq-accented
